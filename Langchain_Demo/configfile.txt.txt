@@ -1,0 +1,2 @@
+#create an .env file and add the below entry
+#create a OPENAI_API_KEY entry
